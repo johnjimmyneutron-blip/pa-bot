@@ -29,7 +29,9 @@
    "uyarilar": [],
    "liste_tarihi": "2026-12-08",
    "liste_zamani": "2026-12-08T05:05:46.689128+00:00",
-   "durum": "bekliyor"
+   "durum": "tetiklendi",
+   "giris": 0.853879988193512,
+   "tetik_zamani": "2026-12-08T05:15:00+00:00"
   }
  }
 }
