@@ -1,4 +1,35 @@
 {
- "liste_tarihi": "2026-12-07",
- "adaylar": {}
+ "liste_tarihi": "2026-12-08",
+ "adaylar": {
+  "JPY=X": {
+   "sembol": "JPY=X",
+   "ad": "USD/JPY",
+   "kurgu": "Geri çekilme",
+   "puan": 6,
+   "tetik": 161.01572412763323,
+   "stop": 160.02012656075613,
+   "hedef": 163.97900390625,
+   "rr_plan": 2.98,
+   "uyarilar": [
+    "Hedefe giderken küçük direnç var (~161.46)"
+   ],
+   "liste_tarihi": "2026-12-08",
+   "liste_zamani": "2026-12-08T05:05:46.689128+00:00",
+   "durum": "bekliyor"
+  },
+  "CHF=X": {
+   "sembol": "CHF=X",
+   "ad": "USD/CHF",
+   "kurgu": "Kırılım",
+   "puan": 4,
+   "tetik": 0.8537700176239014,
+   "stop": 0.8489819918360029,
+   "hedef": 0.8633460691996984,
+   "rr_plan": 2.0,
+   "uyarilar": [],
+   "liste_tarihi": "2026-12-08",
+   "liste_zamani": "2026-12-08T05:05:46.689128+00:00",
+   "durum": "bekliyor"
+  }
+ }
 }
