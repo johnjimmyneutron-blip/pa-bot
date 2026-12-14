@@ -13,7 +13,9 @@
    "uyarilar": [],
    "liste_tarihi": "2026-12-14",
    "liste_zamani": "2026-12-14T05:05:42.792117+00:00",
-   "durum": "bekliyor"
+   "durum": "tetiklendi",
+   "giris": 161.70399475097656,
+   "tetik_zamani": "2026-12-14T08:15:00+00:00"
   },
   "CHF=X": {
    "sembol": "CHF=X",
