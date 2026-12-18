@@ -1,22 +1,6 @@
 {
  "liste_tarihi": "2026-12-18",
  "adaylar": {
-  "JPY=X": {
-   "sembol": "JPY=X",
-   "ad": "USD/JPY",
-   "kurgu": "Kırılım",
-   "puan": 5,
-   "tetik": 161.70399475097656,
-   "stop": 160.82117854527064,
-   "hedef": 163.4696271623884,
-   "rr_plan": 2.0,
-   "uyarilar": [],
-   "liste_tarihi": "2026-12-14",
-   "liste_zamani": "2026-12-14T05:05:42.792117+00:00",
-   "durum": "tetiklendi",
-   "giris": 161.70399475097656,
-   "tetik_zamani": "2026-12-14T08:15:00+00:00"
-  },
   "CHF=X": {
    "sembol": "CHF=X",
    "ad": "USD/CHF",
