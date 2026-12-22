@@ -16,22 +16,6 @@
    "durum": "tetiklendi",
    "giris": 0.8653200268745422,
    "tetik_zamani": "2026-12-14T11:15:00+00:00"
-  },
-  "CC=F": {
-   "sembol": "CC=F",
-   "ad": "Kakao",
-   "kurgu": "Kırılım",
-   "puan": 7,
-   "tetik": 5440.0,
-   "stop": 5207.528571428571,
-   "hedef": 5904.942857142858,
-   "rr_plan": 2.0,
-   "uyarilar": [],
-   "liste_tarihi": "2026-12-18",
-   "liste_zamani": "2026-12-18T05:06:00.841091+00:00",
-   "durum": "tetiklendi",
-   "giris": 5472.0,
-   "tetik_zamani": "2026-12-18T09:45:00+00:00"
   }
  }
 }
