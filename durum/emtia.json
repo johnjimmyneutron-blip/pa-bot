@@ -29,7 +29,9 @@
    "uyarilar": [],
    "liste_tarihi": "2026-12-24",
    "liste_zamani": "2026-12-24T05:05:39.417951+00:00",
-   "durum": "bekliyor"
+   "durum": "tetiklendi",
+   "giris": 1375.9000244140625,
+   "tetik_zamani": "2026-12-24T14:30:00+00:00"
   },
   "KC=F": {
    "sembol": "KC=F",
