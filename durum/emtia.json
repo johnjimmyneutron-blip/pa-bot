@@ -1,5 +1,5 @@
 {
- "liste_tarihi": "2026-12-24",
+ "liste_tarihi": "2026-12-25",
  "adaylar": {
   "CHF=X": {
    "sembol": "CHF=X",
@@ -32,20 +32,6 @@
    "durum": "tetiklendi",
    "giris": 1375.9000244140625,
    "tetik_zamani": "2026-12-24T14:30:00+00:00"
-  },
-  "KC=F": {
-   "sembol": "KC=F",
-   "ad": "Kahve",
-   "kurgu": "Kırılım",
-   "puan": 6,
-   "tetik": 296.0,
-   "stop": 281.5335715157645,
-   "hedef": 324.932856968471,
-   "rr_plan": 2.0,
-   "uyarilar": [],
-   "liste_tarihi": "2026-12-24",
-   "liste_zamani": "2026-12-24T05:05:39.417951+00:00",
-   "durum": "bekliyor"
   }
  }
 }
