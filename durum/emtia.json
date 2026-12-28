@@ -1,22 +1,6 @@
 {
  "liste_tarihi": "2026-12-28",
  "adaylar": {
-  "CHF=X": {
-   "sembol": "CHF=X",
-   "ad": "USD/CHF",
-   "kurgu": "Kırılım",
-   "puan": 4,
-   "tetik": 0.8653200268745422,
-   "stop": 0.8537646761962345,
-   "hedef": 0.8884307282311577,
-   "rr_plan": 2.0,
-   "uyarilar": [],
-   "liste_tarihi": "2026-12-14",
-   "liste_zamani": "2026-12-14T05:05:42.792117+00:00",
-   "durum": "tetiklendi",
-   "giris": 0.8653200268745422,
-   "tetik_zamani": "2026-12-14T11:15:00+00:00"
-  },
   "PL=F": {
    "sembol": "PL=F",
    "ad": "Platin",
