@@ -1,21 +1,4 @@
 {
  "liste_tarihi": "2026-12-29",
- "adaylar": {
-  "PL=F": {
-   "sembol": "PL=F",
-   "ad": "Platin",
-   "kurgu": "Kırılım",
-   "puan": 6,
-   "tetik": 1368.0,
-   "stop": 1331.8628104073662,
-   "hedef": 1440.2743791852677,
-   "rr_plan": 2.0,
-   "uyarilar": [],
-   "liste_tarihi": "2026-12-24",
-   "liste_zamani": "2026-12-24T05:05:39.417951+00:00",
-   "durum": "tetiklendi",
-   "giris": 1375.9000244140625,
-   "tetik_zamani": "2026-12-24T14:30:00+00:00"
-  }
- }
+ "adaylar": {}
 }
