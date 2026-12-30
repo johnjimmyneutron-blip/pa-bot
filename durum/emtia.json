@@ -1,4 +1,19 @@
 {
- "liste_tarihi": "2026-12-29",
- "adaylar": {}
+ "liste_tarihi": "2026-12-30",
+ "adaylar": {
+  "JPY=X": {
+   "sembol": "JPY=X",
+   "ad": "USD/JPY",
+   "kurgu": "Kırılım",
+   "puan": 4,
+   "tetik": 162.82000732421875,
+   "stop": 162.20095552716936,
+   "hedef": 164.05811091831754,
+   "rr_plan": 2.0,
+   "uyarilar": [],
+   "liste_tarihi": "2026-12-30",
+   "liste_zamani": "2026-12-30T05:05:47.603313+00:00",
+   "durum": "bekliyor"
+  }
+ }
 }
